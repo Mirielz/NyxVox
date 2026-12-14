@@ -7,7 +7,7 @@ NyxVox™, Ghost in the Wire™, and Spectre in the Machine™ are trademarks of
 Anton Khomenko.
 Product: NyxVox™
 Editions: Ghost in the Wire™ | Spectre in the Machine™
-License Version: 1.0.0.7 — 2026
+License Version: 1.0.0.8 — 2026
 
 --------------------------------------------------------------------------------
 1. GRANT OF LICENSE
@@ -762,6 +762,10 @@ Full license text: https://openfontlicense.org/open-font-license-official-text/
   Exo 2
   Copyright 2013 The Exo 2 Project Authors (https://github.com/googlefonts/Exo-2.0)
   https://fonts.google.com/specimen/Exo+2
+
+  Inconsolata
+  Copyright 2006 The Inconsolata Project Authors (https://github.com/googlefonts/Inconsolata)
+  https://fonts.google.com/specimen/Inconsolata
 
   Orbitron
   Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron)
