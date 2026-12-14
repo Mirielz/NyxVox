@@ -124,6 +124,7 @@ No external model download required.
 | 📚 | Attach documents |
 | 📡 | Share feedback |
 | 💜 | Support NyxVox |
+| 🌐 | Toggle web search on/off |
 | 🧠 | Toggle RAG memory on/off |
 | 🔊 | Toggle TTS on/off |
 | 🔄 | Reset chat and tokens |
